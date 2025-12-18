@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Game</string>
+    <string name="button1_text">1</string>
+    <string name="button2_text">2</string>
+    <string name="button3_text">3</string>
+    <string name="button4_text">4</string>
+    <string name="name_hint">Введите ваше имя:</string>
+    <string name="agreement">Поставьте подпись под рабочим договором:</string>
+    <string name="corporation">Корпорация</string>
+    <string name="continue_text">Продолжить</string>
+</resources>
